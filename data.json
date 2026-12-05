@@ -1636,7 +1636,7 @@
       "clinic": "Buena"
     }
   ],
-  "inbound_total": 2491,
+  "inbound_total": 2492,
   "inbound_qualified": 51,
   "inbound_timeline": [
     {
@@ -2816,12 +2816,12 @@
     },
     {
       "date": "2026-12-05",
-      "total": 1,
+      "total": 2,
       "qualified": 0
     }
   ],
   "meta": {
-    "last_built": "2026-12-04T23:53:12.043617Z",
+    "last_built": "2026-12-05T06:24:26.741254Z",
     "pair_secondaries": [
       "David Cho",
       "Sonia Lee"
