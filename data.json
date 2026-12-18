@@ -3,14 +3,14 @@
     "exchange_rate": 1346.0,
     "influencer": {
       "total_krw": 1000000000.0,
-      "spent_krw": 864347681.0,
-      "total_usd": 743191.0,
+      "spent_krw": 864341258.0,
+      "total_usd": 743196.0,
       "spent_usd": 642375.0
     },
     "doctor": {
       "total_krw": 220000000.0,
-      "spent_krw": 184912209.0,
-      "total_usd": 163502.0,
+      "spent_krw": 184910835.0,
+      "total_usd": 163503.0,
       "spent_usd": 137425.0
     }
   },
@@ -1636,7 +1636,7 @@
       "clinic": "Buena"
     }
   ],
-  "inbound_total": 2548,
+  "inbound_total": 2550,
   "inbound_qualified": 51,
   "inbound_timeline": [
     {
@@ -2883,10 +2883,15 @@
       "date": "2026-12-18",
       "total": 6,
       "qualified": 0
+    },
+    {
+      "date": "2026-12-19",
+      "total": 2,
+      "qualified": 0
     }
   ],
   "meta": {
-    "last_built": "2026-12-18T14:50:18.310318Z",
+    "last_built": "2026-12-18T19:20:05.685800Z",
     "pair_secondaries": [
       "David Cho",
       "Sonia Lee"
