@@ -2951,17 +2951,17 @@
     },
     {
       "date": "2027-01-01",
-      "total": 8,
+      "total": 7,
       "qualified": 0
     },
     {
       "date": "2027-01-02",
-      "total": 3,
+      "total": 4,
       "qualified": 0
     }
   ],
   "meta": {
-    "last_built": "2027-01-01T20:21:18.829868Z",
+    "last_built": "2027-01-02T01:26:53.147192Z",
     "pair_secondaries": [
       "David Cho",
       "Sonia Lee"
